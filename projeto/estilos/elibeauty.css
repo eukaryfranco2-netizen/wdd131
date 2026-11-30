@@ -1,0 +1,402 @@
+/* ========== Variáveis ========== */
+:root {
+  --rosa: #C2185B;
+  --rosa-escuro: #9C1348;
+  --rosa-claro: #FCE4EC;
+  --rose: #A64B5C;
+  --cacau: #3A2A30;
+  --branco: #FFFFFF;
+  --fonte-titulo: "Playfair Display", serif;
+  --fonte-texto: "Poppins", sans-serif;
+}
+
+/* ========== Base ========== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  margin: 0;
+  font-family: var(--fonte-texto);
+  color: var(--cacau);
+  background-color: var(--branco);
+  line-height: 1.6;
+}
+
+h1,
+h2,
+h3 {
+  font-family: var(--fonte-titulo);
+  color: var(--rosa);
+  line-height: 1.2;
+}
+
+a {
+  color: var(--rosa);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+main {
+  flex: 1;
+  padding: 1rem 1.5rem;
+}
+
+section {
+  margin: 2.5rem 0;
+}
+
+.pagina-produtos > h1,
+.pagina-produtos > p {
+  text-align: center;
+}
+
+/* ========== Cabeçalho e menu ========== */
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1rem;
+  background-color: var(--branco);
+  border-bottom: 3px solid var(--rosa-claro);
+}
+
+.logo {
+  font-family: var(--fonte-titulo);
+  font-size: 1.9rem;
+  font-weight: 700;
+  color: var(--rosa);
+  text-decoration: none;
+}
+
+.logo span {
+  color: var(--rose);
+}
+
+nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+header nav a {
+  display: block;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  color: var(--cacau);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+header nav a:hover,
+header nav a[aria-current="page"] {
+  background-color: var(--rosa);
+  color: var(--branco);
+}
+
+/* ========== Botão ========== */
+.botao {
+  display: inline-block;
+  padding: 0.6rem 1.4rem;
+  border: none;
+  border-radius: 999px;
+  background-color: var(--rosa);
+  color: var(--branco);
+  font-family: var(--fonte-texto);
+  font-size: 1rem;
+  font-weight: 600;
+  text-align: center;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.botao:hover {
+  background-color: var(--rosa-escuro);
+}
+
+/* ========== Início ========== */
+.apresentacao {
+  margin-top: 1rem;
+  padding: 2.5rem 1.5rem;
+  border-radius: 16px;
+  background-color: var(--rosa-claro);
+  text-align: center;
+}
+
+.apresentacao h1 {
+  margin: 0 0 0.5rem;
+  font-size: 2rem;
+}
+
+.apresentacao p {
+  max-width: 560px;
+  margin: 0 auto 1.5rem;
+}
+
+/* ========== Categorias ========== */
+.categorias {
+  text-align: center;
+}
+
+.categorias ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.categorias a {
+  display: block;
+  padding: 0.6rem 1.2rem;
+  border-radius: 999px;
+  background-color: var(--rosa-claro);
+  color: var(--rosa);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.categorias a:hover {
+  background-color: var(--rosa);
+  color: var(--branco);
+}
+
+/* ========== Produtos (cartões criados pelo JavaScript) ========== */
+.grade-produtos {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1.25rem;
+}
+
+.cartao-produto {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid var(--rosa-claro);
+  border-radius: 14px;
+  box-shadow: 0 2px 8px rgba(194, 24, 91, 0.1);
+}
+
+.cartao-produto img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  background-color: var(--rosa-claro);
+}
+
+.cartao-corpo {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 1rem;
+}
+
+.cartao-corpo h3 {
+  margin: 0;
+  font-size: 1.15rem;
+  color: var(--cacau);
+}
+
+.cartao-corpo p {
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.preco {
+  color: var(--rose);
+  font-weight: 600;
+}
+
+.cartao-corpo .botao {
+  margin-top: auto;
+}
+
+.favorito {
+  padding: 0.5rem 1rem;
+  border: 2px solid var(--rosa);
+  border-radius: 999px;
+  background-color: var(--branco);
+  color: var(--rosa);
+  font-family: var(--fonte-texto);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.favorito[aria-pressed="true"] {
+  background-color: var(--rosa-claro);
+}
+
+.favorito:hover {
+  background-color: var(--rosa-claro);
+}
+
+/* ========== Dicas ========== */
+.dica {
+  margin-bottom: 1rem;
+  padding: 1rem 1.25rem;
+  border-left: 6px solid var(--rose);
+  border-radius: 10px;
+  background-color: var(--rosa-claro);
+}
+
+.dica h3 {
+  margin-top: 0;
+}
+
+.dica p {
+  margin-bottom: 0;
+}
+
+/* ========== Referências ========== */
+.lista-referencias {
+  max-width: 720px;
+  margin: 0;
+  padding: 1rem 1.25rem 1rem 2.25rem;
+  border-left: 6px solid var(--rose);
+  border-radius: 10px;
+  background-color: var(--rosa-claro);
+}
+
+.lista-referencias li {
+  margin-bottom: 0.5rem;
+}
+
+/* ========== Formulário ========== */
+form {
+  display: grid;
+  gap: 1rem;
+  max-width: 560px;
+  margin-inline: auto;
+  padding: 1.5rem;
+  border-radius: 14px;
+  background-color: var(--rosa-claro);
+}
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+label {
+  font-weight: 500;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid var(--rose);
+  border-radius: 8px;
+  background-color: var(--branco);
+  color: var(--cacau);
+  font-family: var(--fonte-texto);
+  font-size: 1rem;
+}
+
+input:focus,
+select:focus,
+textarea:focus,
+.botao:focus-visible,
+.favorito:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--rosa);
+  outline-offset: 2px;
+}
+
+#retorno-form {
+  min-height: 1.5rem;
+  margin: 0;
+  font-weight: 600;
+}
+
+/* ========== Redes sociais ========== */
+.redes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.redes a {
+  display: block;
+  padding: 0.5rem 1.1rem;
+  border-radius: 999px;
+  background-color: var(--rosa);
+  color: var(--branco);
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.redes a:hover {
+  background-color: var(--rosa-escuro);
+}
+
+/* ========== Rodapé ========== */
+footer {
+  margin-top: 3rem;
+  padding: 1.5rem 1rem;
+  background-color: var(--rosa);
+  color: var(--branco);
+  text-align: center;
+}
+
+footer p {
+  margin: 0.25rem 0;
+}
+
+footer a {
+  color: var(--branco);
+}
+
+/* ========== Tablet e maior ========== */
+@media (min-width: 600px) {
+  .grade-produtos {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (min-width: 800px) {
+  header {
+    flex-direction: row;
+    justify-content: space-between;
+    padding-inline: 2rem;
+  }
+
+  .apresentacao h1 {
+    font-size: 3rem;
+  }
+
+  main {
+    padding-inline: 2rem;
+  }
+
+  .grade-produtos {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+@media (min-width: 1200px) {
+  .grade-produtos {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
