@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Achadinhos de beleza por categoria: rosto, olhos, lábios, cabelo e acessórios, com preço aproximado e para que serve.">
+    <title>Produtos | EliBeauty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="estilos/elibeauty.css">
+    <script src="scripts/elibeauty.js" defer></script>
+</head>
+<body>
+<header>
+    <a class="logo" href="elibeauty.html">Eli<span>Beauty</span></a>
+    <nav aria-label="Menu principal">
+        <ul>
+            <li><a href="elibeauty.html">Início</a></li>
+            <li><a href="produtos.html" aria-current="page">Produtos</a></li>
+            <li><a href="dicas.html">Dicas</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main>
+    <h1>Produtos</h1>
+    <p>Todos os achadinhos organizados por categoria. Os preços são aproximados.</p>
+
+    <nav class="categorias" aria-label="Categorias de produtos">
+        <ul>
+            <li><a href="#rosto">Rosto</a></li>
+            <li><a href="#olhos">Olhos</a></li>
+            <li><a href="#labios">Lábios</a></li>
+            <li><a href="#cabelo">Cabelo</a></li>
+            <li><a href="#acessorios">Acessórios</a></li>
+            </ul>
+    </nav>
+
+        <section id="rosto" aria-labelledby="titulo-rosto">
+            <h2 id="titulo-rosto">Rosto</h2>
+            <div class="grade-produtos" data-categoria="rosto"></div>
+        </section>
+
+        <section id="olhos" aria-labelledby="titulo-olhos">
+            <h2 id="titulo-olhos">Olhos</h2>
+            <div class="grade-produtos" data-categoria="olhos"></div>
+        </section>
+
+        <section id="labios" aria-labelledby="titulo-labios">
+            <h2 id="titulo-labios">Lábios</h2>
+            <div class="grade-produtos" data-categoria="labios"></div>
+        </section>
+
+        <section id="cabelo" aria-labelledby="titulo-cabelo">
+            <h2 id="titulo-cabelo">Cabelo</h2>
+            <div class="grade-produtos" data-categoria="cabelo"></div>
+        </section>
+
+        <section id="acessorios" aria-labelledby="titulo-acessorios">
+            <h2 id="titulo-acessorios">Acessórios</h2>
+            <div class="grade-produtos" data-categoria="acessorios"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 EliBeauty. Os preços são aproximados e podem mudar.</p>
+        <p><a href="referencias.html">Referências</a></p>
+    </footer>
+</body>
+</html>
